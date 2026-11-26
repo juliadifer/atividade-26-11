@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif
+}
+body{
+    background-color: #EFE7D4;
+    color: rgb(20, 20, 20);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.caixinha{
+    background-color: #839455;
+    width: 500px;
+    padding: 20px;
+    margin: 300px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px;
+}
+p,h1{
+    text-align: center;
+}
